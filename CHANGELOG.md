@@ -7,6 +7,11 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Security
+
+- Build with Go 1.27.5 (`toolchain go1.27.5`, and the `golang:1.27-trixie` build image re-pinned to its 1.27.5 digest), fixing the
+  standard library vulnerabilities govulncheck reports for 1.27.4 (GO-2026-7038, GO-2026-7049, GO-2026-7051, GO-2026-7052).
+
 ## [0.2.0] - 2026-11-17
 
 ### Added
